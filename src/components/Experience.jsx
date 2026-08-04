@@ -4,7 +4,7 @@ import { experience } from "../data/content";
 
 export default function Experience() {
   return (
-    <section id="experience" className="relative px-6 py-28 md:px-12">
+    <section id="experience" className="relative px-6 pt-28 md:px-12">
       <div className="mx-auto max-w-[1600px]">
         <SectionHeading eyebrow={experience.eyebrow} heading={experience.heading} />
 
