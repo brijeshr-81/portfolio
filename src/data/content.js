@@ -1,11 +1,14 @@
 export const hero = {
   location: "BENGALURU, IN",
   stackTag: ".NET / AZURE / MICROSERVICES",
-  name: "BRIJESH R.",
-  titleSolid: ["BACKEND", "SYSTEMS"],
-  titleOutline: "ENGINEER",
-  lead: "Senior Software Engineer building distributed systems in .NET, Azure & microservices.",
-  sub: "8+ years shipping cloud-native platforms for healthcare, at scale.",
+  name: "Brijesh.R",
+  role: "SENIOR .NET ENGINEER",
+  paragraphs: [
+    "8+ years in .NET engineering at OneAdvanced, Bengaluru — still writing code every day.",
+    "Own architecture and delivery across 3 healthcare SaaS platforms built for UK NHS clients — distributed, event-driven systems on .NET Core, Azure Service Bus & APIM, serving 150K+ API requests/day across 20+ tenant environments.",
+    "Day to day: C# and SQL Server/PostgreSQL/Redis on the backend, ReactJS on the frontend, Docker and GitHub Actions/Harness for delivery — with Claude Code and Copilot woven into how the team ships.",
+    "Equal parts hands-on and people — sprint planning, hiring, stakeholder calls with NHS clients, and leading 8–10 engineers day to day.",
+  ],
 };
 
 export const approach = {
@@ -30,7 +33,7 @@ export const approach = {
     {
       num: "03",
       title: "People make systems.",
-      body: "I lead 7–10 engineers across 3 products — running 1:1s, reviews, hiring and structured growth plans. Great architecture is only as resilient as the team behind it.",
+      body: "I lead 8–10 engineers across 3 products — running 1:1s, reviews, hiring and structured growth plans. Great architecture is only as resilient as the team behind it.",
     },
   ],
   stats: [
@@ -39,26 +42,9 @@ export const approach = {
     { value: 25, suffix: "%", label: "FEWER PRODUCTION INCIDENTS" },
     { value: 70, suffix: "%", label: "CI PIPELINE TIME CUT (40→12M)" },
   ],
-  marquee: [
-    "MICROSERVICES",
-    "AZURE CLOUD",
-    "SYSTEM DESIGN",
-    "DISTRIBUTED SYSTEMS",
-    "EVENT-DRIVEN",
-    ".NET CORE",
-    "CI/CD",
-    "AKS · DOCKER",
-  ],
 };
 
 export const capabilities = {
-  eyebrow: "[02] CAPABILITIES",
-  heading: [
-    "A backend & cloud toolkit, ",
-    { text: "battle-tested in production.", muted: true },
-  ],
-  intro:
-    "From service boundaries and event-driven messaging to CI/CD pipelines and team delivery — the full stack of scaling engineering.",
   groups: [
     {
       num: "01",
@@ -112,7 +98,7 @@ export const capabilities = {
 };
 
 export const experience = {
-  eyebrow: "[03] TRAJECTORY",
+  eyebrow: "[02] TRAJECTORY",
   heading: ["Eight years, one direction — ", { text: "up.", accent: true }],
   roles: [
     {
@@ -122,7 +108,7 @@ export const experience = {
       org: "Healthcare Product Group",
       current: true,
       bullets: [
-        "Lead 7–10 engineers across 3 healthcare product lines in a de facto Engineering Manager role.",
+        "Lead 8–10 engineers across 3 healthcare product lines in a de facto Engineering Manager role.",
         "Architect microservices-based, multi-tenant platforms handling 150K+ API requests/day.",
         "Led monolith-to-microservices migration; modernized CI/CD (Jenkins → GitHub Actions, Harness) & AKS.",
         "Improved system performance 35–40% and cut production incidents ~25% via observability.",
@@ -159,7 +145,7 @@ export const experience = {
 };
 
 export const work = {
-  eyebrow: "[04] SELECTED WORK",
+  eyebrow: "[03] SELECTED WORK",
   heading: ["Systems that ship, scale, and ", { text: "stay up.", accent: true }],
   projects: [
     {
@@ -190,7 +176,7 @@ export const work = {
 };
 
 export const contact = {
-  eyebrow: "[05] CONTACT",
+  eyebrow: "[04] CONTACT",
   headingSolid: "LET'S",
   headingOutline: "BUILD.",
   blurb:
@@ -203,7 +189,6 @@ export const contact = {
 
 export const nav = [
   { label: "ABOUT", href: "#about" },
-  { label: "STACK", href: "#stack" },
   { label: "EXPERIENCE", href: "#experience" },
   { label: "WORK", href: "#work" },
 ];

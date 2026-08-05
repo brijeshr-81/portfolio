@@ -1,12 +1,11 @@
 import { motion } from "framer-motion";
 import SectionHeading from "./SectionHeading";
 import CountUp from "./CountUp";
-import Marquee from "./Marquee";
 import { approach } from "../data/content";
 
 export default function Approach() {
   return (
-    <section id="about" className="relative px-6 py-28 md:px-12">
+    <section id="about" className="relative px-6 pt-28 md:px-12">
       <div className="mx-auto max-w-[1600px]">
         <SectionHeading eyebrow={approach.eyebrow} heading={approach.heading} />
 
@@ -65,10 +64,6 @@ export default function Approach() {
               </div>
             </motion.div>
           ))}
-        </div>
-
-        <div className="mt-16">
-          <Marquee items={approach.marquee} />
         </div>
       </div>
     </section>

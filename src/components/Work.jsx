@@ -5,7 +5,7 @@ import { work } from "../data/content";
 
 export default function Work() {
   return (
-    <section id="work" className="relative px-6 py-28 md:px-12">
+    <section id="work" className="relative px-6 pt-28 md:px-12">
       <div className="mx-auto max-w-[1600px]">
         <SectionHeading eyebrow={work.eyebrow} heading={work.heading} />
 

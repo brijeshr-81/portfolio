@@ -47,7 +47,7 @@ export default function Navbar() {
         scrolled ? "bg-ink/80 backdrop-blur-md border-b border-panel-border" : ""
       }`}
     >
-      <nav className="mx-auto flex max-w-[1600px] items-center justify-between px-6 py-5 md:px-12">
+      <nav className="mx-auto flex max-w-[1600px] items-center justify-between py-5 pr-6 pl-4 md:pr-12 md:pl-6">
         <a
           href="#top"
           onClick={handleClick("#top")}
